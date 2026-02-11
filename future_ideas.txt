@@ -1,0 +1,50 @@
+AUTHENTICATION:
+    PAGES:
+        INTRO:
+            1.MOŻE DODAĆ STRONĘ ZAPOZNAWCZĄ PRZY PIERWSZYM URUCHOMIENIU
+            
+        LOGIN:
+            1.PRZYCISK ZAPAMIETAJ MNIE
+            2.logowanie przy użyciu apple
+        
+        REGISTER:
+            1.rejestracja przy użyciu apple
+            2.zaktualizuj form (firebase) z treścią przesyłaną na email do potwierdzania email
+            3.Add biometric authentication support
+            4.Implement multi-factor authentication
+            5.Add password strength indicator
+            6.Implement progressive profiling
+
+        FORGOTPASS:   
+            1.zaktualizuj form (firebase) z treścią przesyłaną na email  w celu zmiany hasła 
+
+SERVICES:
+    NOTIFY:
+        1.przycisk włącz/wyłącz powiadomienia
+        2.powiadomienia konkretnych assetów np.przy zmianie ceny wyskakuje powiadomienie
+        3.powiadomienia przy zapisywaniu zmian typu zmiana zdjęcia profilowego
+
+HOME SCREEN WIDGET:
+    1.DODAĆ 2/3 RÓŻNE 
+
+AI CHAT:
+    1.DODAĆ ALE ZAMIENIĆ na DARMOWYM API
+
+PROFILE:
+    PAGES:
+        PROFILE:
+            1.edycja koloru w profilu
+            2.edycja bio w porfilu
+            3.pole bio w profilu
+            4.zablokuj możliwość tworzenia nieskończonych imion i nazwisk
+
+SOCIAL:
+    PAGES:
+        SOCIAL:
+            1.strona social
+
+PROFILE:
+    PAGES:
+        PROFILE:
+            
+USTAWIENIA - przy włączaniu ma być domyślny motyw urządzenia
